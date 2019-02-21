@@ -51,6 +51,7 @@
 
 
 ## **`list_items`**
+### (joins-table)
 
 | column name | data type | details                   |
 |-------------|-----------|---------------------------|
