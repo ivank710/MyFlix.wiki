@@ -1,4 +1,4 @@
-# Schema
+# Database Schema
 
 
 ## **`users`**
@@ -22,11 +22,9 @@
 | `title`      | string    | not null, indexed, unique |   
 | `description`| text      | not null                  |   
 | `year`       | integer   | not null                  |   
-| `genre`      | string    | not null                  |   
-| `list_id`   | integer   
+| `genre`      | string    | not null                  |      
 
 + index on `title, unique: true`
-+ `list_id` references `lists`
 
 
 ## **`profiles`**
@@ -50,3 +48,17 @@
 
 + `profile_id` references `profiles`
 + index on `profile_id, unique: true`
+
+
+## **`list_items`**
+
+| column name | data type | details                   |
+|-------------|-----------|---------------------------|
+| id          | integer   | not null                  |
+| list_id     | integer   | not null, foreign key, indexed, unique |
+| movie_id    | integer   | not null, foreign key, indexed, unique |
+
++ `list_id` references `lists`
++ `movie_id` references `movies`
++ index on `list_id, unique: true`
++ index on `movie_id, unique: true`
