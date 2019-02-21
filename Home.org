@@ -3,5 +3,6 @@
 Welcome to MyFlix!
 
 + [[https://github.com/ivank710/Myflix/wiki/Database-Schema][Database Schema]]
++ [[https://github.com/ivank710/Myflix/wiki/Sample-State][Sample State]]
 
 
