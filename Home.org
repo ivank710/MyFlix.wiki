@@ -1,35 +1,5 @@
-* Myflix
+* MyFlix
 
-** MOVIES
-| column      | data type | details                   |   
-|-------------|-----------|---------------------------|
-| id          | integer   | not null                  |   
-| title       | string    | not null, indexed, unique |   
-| description | text      | not null                  |   
-| year        | integer   | not null                  |   
-| genre       | string    | not null                  |   
-| created_at  | datetime  | not null                  |   
-| updated_at  | datetime  | not null                  |   
-
-
-** PROFILES
-| column     | data type | details                        |  
-|------------|-----------|--------------------------------|
-| id         | integer   | not null                       |   
-| username   | string    | not null                       |   
-| user_id    | integer   | not null, foreign_key, indexed |   
-| created_at | datetime  | not null                       |   
-| updated_at | datetime  | not null                       |   
-
-** USERS
-| column          | data type | details                   |   
-|-----------------|-----------|---------------------------|
-| id              | integer   | not null                  |   
-| email           | string    | not null, indexed, unique |   
-| password_digest | string    | not null                  |   
-| session_token   | string    | not null, indexed, unique |   
-| created_at      | datetime  | not null                  |   
-| updated_at      | datetime  | not null                  |   
-
+Welcome to MyFlix!
 
 
