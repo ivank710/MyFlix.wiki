@@ -2,7 +2,9 @@
 
 Welcome to the MyFlix wiki!
 
++ [[https://github.com/ivank710/MyFlix/wiki/MVP-List][MVP List]]
 + [[https://github.com/ivank710/Myflix/wiki/Sample-State][Sample State]]
 + [[https://github.com/ivank710/Myflix/wiki/Database-Schema][Database Schema]]
+
 
 
