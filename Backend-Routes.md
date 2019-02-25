@@ -6,11 +6,11 @@
 ## API Endpoints
 
 ### Users
-* `POST /users` - sign up
+* `POST /users` - Sign up
 
 ### Session
-* `POST /session` - sign in
-* `DELETE /session` - sign out
+* `POST /session` - Sign in
+* `DELETE /session` - Sign out
 
 ### Movies
 * `GET /api/movies` - Index
