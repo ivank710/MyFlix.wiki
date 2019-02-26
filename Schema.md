@@ -25,6 +25,7 @@
 | `genre`      | string    | not null                  |      
 
 + index on `title, unique: true`
++ index on `genre`
 
 
 ## **`profiles`**
@@ -61,5 +62,4 @@
 
 + `list_id` references `lists`
 + `movie_id` references `movies`
-+ index on `list_id, unique: true`
-+ index on `movie_id, unique: true`
++ index on `list_id, movie_id, unique: true`
