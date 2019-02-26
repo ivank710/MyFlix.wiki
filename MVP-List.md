@@ -6,7 +6,7 @@
 ## 2) Hosting on Heroku (.5 days)
 
 ## 3) Displaying Movies Page (2 days)
-* User can see a movie play right when one enters
+* User can see a movie playing right when one enters
 * User can view multiple lists of movies sorted by genre
 * User can hover on a movie to see its details
 
