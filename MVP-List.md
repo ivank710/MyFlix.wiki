@@ -16,10 +16,10 @@
 * User can expand movie to full screen
 * User can exit movie and return to homepage
 
-## 5) Searching a Movie (2 days)
+## 5) Searching a Movie (1 day)
 * User can find a movie through the search bar (by title and genre)
 * user can instantly see filtered results as one types
 
-## 6) Making a User's List (2 days)
+## 6) Making a User's List (CRUD) (2 days)
 * User can add a movie to their list 
 * User can remove a movie from their list
