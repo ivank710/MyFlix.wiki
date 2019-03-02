@@ -6,24 +6,24 @@
 ## API Endpoints
 
 ### Users
-* `POST /users` - Sign up
+* `POST /api/users` - Sign up
 
 ### Session
-* `POST /session` - Sign in
-* `DELETE /session` - Sign out
+* `POST /api/session` - Sign in
+* `DELETE /api/session` - Sign out
 
 ### Movies
 * `GET /api/movies` - Index
-* `GET /movies/:id` - Show
+* `GET /api/movies/:id` - Show
 
 ### Profiles
 * `GET /api/profiles` - Index
-* `GET /profiles/:id` - Show
-* `PATCH /profiles/:id` - Update
+* `GET /api/profiles/:id` - Show
+* `PATCH /api/profiles/:id` - Update
 
 ### Lists
-* `GET /lists/:id` - Show
+* `GET /api/lists/:id` - Show
 
 ### Genres
 * `GET /api/genres` - Index
-* `GET /genres/:id` - Show
+* `GET /api/genres/:id` - Show
