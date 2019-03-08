@@ -1,6 +1,6 @@
 * MyFlix
 
-Welcome to the MyFlix wiki!
+Welcome to the WorldFlix wiki!
 
 + [[https://github.com/ivank710/MyFlix/wiki/Backend-Routes][Backend Routes]]
 + [[https://github.com/ivank710/MyFlix/wiki/Frontend-Routes-and-Components][Frontend Routes and Components]]
